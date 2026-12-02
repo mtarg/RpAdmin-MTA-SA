@@ -1,5 +1,5 @@
 local licenseURL = "https://api.github.com/repos/royalputo/RpAdmin-Key/contents/rp_menu.lua"
-local githubToken = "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"
+local githubToken = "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"
 
 local options = {
     headers = {
