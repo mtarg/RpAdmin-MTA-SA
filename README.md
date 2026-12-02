@@ -16,6 +16,7 @@
 
 * 🌐 **Main Website:** [https://rpadmin.mtarg.xyz/](https://rpadmin.mtarg.xyz/)
 * 📚 **Free Documentation & Setup Guides:** [https://docs.rpadmin.mtarg.xyz/](https://docs.rpadmin.mtarg.xyz/)
+* * 📚 **Discord Server:** [https://docs.rpadmin.mtarg.xyz/](https://discord.gg/Q363wKTYxd)
 
 ---
 
